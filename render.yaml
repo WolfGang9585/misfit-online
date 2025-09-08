@@ -1,0 +1,6 @@
+services:
+- type: web
+  name: og-vault
+  env: node
+  startCommand: node app.js
+  healthCheckPath: /health

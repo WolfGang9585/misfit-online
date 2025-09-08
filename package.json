@@ -1,0 +1,1 @@
+{ "name": "og-vault", "scripts": { "start": "node app.js" } }
